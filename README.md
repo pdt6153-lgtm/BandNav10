@@ -1,37 +1,29 @@
 # BandNav 10
 
-Ứng dụng dẫn đường thử nghiệm cho điện thoại Android và Xiaomi Smart Band 10. Hai thiết bị trao đổi chỉ dẫn và ảnh qua Mi Fitness. Không cần tài khoản GitHub để tải, không cần G Navigation hoặc gói Premium.
+Ứng dụng chỉ đường trên điện thoại Android cho người dùng Xiaomi Smart Band 10. Bản 5.3 chỉ cần một APK và Mi Fitness đã ghép đôi với vòng. Không cần cài phần mềm lên vòng, dùng AstroBox hay nhập nhật ký ghép đôi.
 
-## Tải bản mới nhất
+## [Tải BandNav 10 cho Android](https://github.com/pdt6153-lgtm/BandNav10/releases/latest/download/01_BandNav10.apk)
 
-| Thiết bị | Tệp |
-| --- | --- |
-| Điện thoại Android | [Tải APK](https://github.com/pdt6153-lgtm/BandNav10/releases/latest/download/01_BandNav10.apk) |
-| Mi Band 10 đã hỗ trợ cài Vela | [Tải RPK](https://github.com/pdt6153-lgtm/BandNav10/releases/latest/download/02_BandNav10-watch.rpk) |
-| Kiểm tra tính toàn vẹn | [SHA-256](https://github.com/pdt6153-lgtm/BandNav10/releases/latest/download/03_SHA256SUMS.txt) |
+Cài APK trên điện thoại và chọn **Cập nhật** nếu đã có BandNav. Nếu bộ kiểm tra của bản 5.1 hoặc 5.2 không nhận bản mới, dùng liên kết trên. Các bản cũ từng kiểm tra thêm một gói dành cho vòng.
 
-## Điểm mới trong 5.2
+## Thiết lập một lần trên điện thoại
 
-Điện thoại giữ lại nét đường khi tuyến không đổi, nén ảnh ngoài luồng giao diện và ưu tiên chỉ dẫn chữ. Vòng xác nhận theo nhóm tối đa bốn mảnh. Nếu chưa nâng cấp RPK 5.1, điện thoại vẫn dùng cách xác nhận từng mảnh. Để dùng chế độ mới, cập nhật cả hai tệp.
+1. Mở BandNav 10, chọn **Vòng tay** và cho phép gửi thông báo.
+2. Chọn **Mở Mi Fitness**. Vào **Thiết bị → Thông báo và cuộc gọi → Thông báo ứng dụng**, bật thông báo cho **BandNav 10**. Tên mục có thể khác theo phiên bản Mi Fitness. Nếu muốn thử khi điện thoại đang sáng, tắt tùy chọn chỉ nhận khi điện thoại bị khóa.
+3. Trở lại **BandNav → Vòng tay → Gửi thử chỉ dẫn**. Khi chưa dẫn đường, điện thoại sẽ phát thông báo rẽ phải sau 50 m vào An Dương Vương. Thông báo thử tự tắt sau 30 giây. Kiểm tra vòng có nhận được hay không.
+4. Trong **Bản đồ**, cấp quyền vị trí để tìm đường và bắt đầu hành trình. Nếu chỉ dùng dẫn đường có sẵn của BandNav, không cần cấp quyền đọc thông báo của các ứng dụng khác.
 
-## Cài đặt và thử kết nối
+## Bạn sẽ thấy gì?
 
-1. Tải APK trên điện thoại và mở tệp để cập nhật BandNav. Nếu Android báo chữ ký khác, dừng cài đặt và kiểm tra nguồn tệp.
-2. Cập nhật RPK trên vòng bằng cách đã dùng để cài BandNav. Cần dùng APK và RPK cùng phiên bản. Khả năng cài RPK tùy thiết bị, firmware và Mi Fitness.
-3. Mở Mi Fitness và kiểm tra vòng đang kết nối. Mở BandNav 5.2 trên vòng và giữ màn hình này.
-4. Trên điện thoại vào **Vòng tay → Nối lại**. Chấp nhận quyền quản lý thiết bị của Mi Fitness nếu có yêu cầu. Khi vòng phản hồi, chọn **Gửi thử ảnh và chỉ dẫn** để bật chế độ Vela.
-5. Khi chưa dẫn đường, vòng sẽ nhận chỉ dẫn rẽ phải sau 50 m và ảnh thử. Trạng thái **Vòng đã lưu ảnh** xác nhận ứng dụng trên vòng đã ghi xong JPEG. Kiểm tra trực tiếp xem màn hình có hiện ảnh hay không.
-6. Để dùng bản đồ thực, mở **Bản đồ** trong BandNav, chọn điểm đến và bắt đầu dẫn đường. Giữ thẻ Bản đồ mở để có ảnh mới. Khi chỉ đọc thông báo từ Google Maps, vòng nhận chỉ dẫn bằng chữ.
+- Điện thoại hiển thị tuyến đường và dịch chuyển bản đồ theo vị trí GPS khi dẫn đường.
+- Mi Band nhận thông báo với hướng rẽ, khoảng cách và tên đường. Mục Nhạc có thể hiển thị khoảng cách cập nhật nếu firmware hỗ trợ. Tắt tùy chọn này trong Cài đặt nếu muốn dùng trình phát nhạc khác.
+- [Xiaomi xác nhận Mi Band 10 không hiển thị ảnh trong thông báo](https://mi.com/global/support/faq/details/KA-579104). Bản này không truyền được bản đồ cuộn lên vòng. Ảnh xem trước và thông báo mở rộng hiển thị trên điện thoại.
+- Nếu điện thoại nhận thông báo nhưng vòng không nhận, kiểm tra kết nối Mi Fitness, quyền đọc thông báo của Mi Fitness và chế độ Không làm phiền. [Hướng dẫn của Xiaomi](https://mi.com/global/support/faq/details/KA-592722).
 
-## Cập nhật
+## Quyền riêng tư và cập nhật
 
-Từ phiên bản 5.1, mở **Cài đặt → Kiểm tra bản cập nhật** để so sánh với bản phát hành trên GitHub. Tải APK và RPK cùng phiên bản. Có thể dùng **Kiểm tra APK đã tải** để so sánh mã gói, chữ ký và phiên bản trước khi mở APK trong thư mục Tải xuống. Android yêu cầu bạn xác nhận cài đặt.
+Tìm đường sử dụng các dịch vụ bản đồ trực tuyến. Tính năng đọc thông báo để lấy chỉ dẫn từ Google Maps là tùy chọn. Khi mở Cài đặt, ứng dụng kiểm tra phiên bản công khai trên GitHub. Bạn tự xác nhận việc cài đặt APK trong Android.
 
-## Giới hạn và quyền riêng tư
+Các kiểm thử phần mềm không thay thế kiểm tra thực tế trên vòng. Hãy thử khi đang dừng ở nơi an toàn.
 
-- Phiên bản 5.2 đã kiểm thử phần mềm và mô phỏng đường truyền. Chưa xác minh trên vòng thật. Nếu vòng không phản hồi, kiểm tra phiên bản trên hai thiết bị, mở lại Mi Fitness và thử **Nối lại**.
-- Không cần nhập nhật ký ghép đôi hoặc đổi mặt đồng hồ để dùng Interconnect.
-- Chức năng tìm đường dùng dịch vụ bản đồ trực tuyến. Mở Cài đặt sẽ gửi yêu cầu kiểm tra phiên bản đến GitHub. Chỉ cấp quyền đọc thông báo nếu cần dùng các tính năng liên quan.
-- Hãy thiết lập lộ trình và kiểm tra màn hình khi đã dừng ở nơi an toàn.
-
-[Danh sách bản phát hành](https://github.com/pdt6153-lgtm/BandNav10/releases)
+[Bản phát hành](https://github.com/pdt6153-lgtm/BandNav10/releases) · [Mã SHA-256](https://github.com/pdt6153-lgtm/BandNav10/releases/latest/download/02_SHA256SUMS.txt)
